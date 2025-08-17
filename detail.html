@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>strings</title>
+    </head>
+    <body>
+        <h1 id="result1"></h1>
+                <h1 id="result3"></h1>
+        <h1 id="result2"></h1>
+        <script>
+            var text="i love to watch movies"
+            var search=text.search("movies")
+            document.getElementById("result1").innerHTML=search
+
+            var replace=text.replace("love","hate")
+                        document.getElementById("result2").innerHTML = replace
+                        var x=20
+                        var y=10
+                        var additon=String(x)+String(y)
+                document.getElementById("result3").innerHTML = additon
+
+            </script>
+    </body>
+</html>
